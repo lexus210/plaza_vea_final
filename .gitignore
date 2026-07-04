@@ -1,0 +1,52 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Archivos compilados
+*.pyo
+*.pyd
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Modelos muy grandes (opcional)
+# *.pkl
+
+# Si quieres subir los modelos,
+# comenta la línea anterior.
